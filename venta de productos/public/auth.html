@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Login / Registro</title>
+  <!-- 
+    Página de autenticación para la tienda online
+    Permite a los usuarios registrarse o iniciar sesión
+  -->
+</head>
+<body>
+  <!-- FORMULARIO DE INICIO DE SESIÓN -->
+  <h2>Iniciar Sesión</h2>
+  <form action="../api/routes/auth.php?action=login" method="POST">
+    <!-- 
+      Campo email: tipo email para validación automática en navegador
+      required: obligatorio para enviar el formulario
+    -->
+    <input type="email" name="email" placeholder="Correo" required>
+    
+    <!-- 
+      Campo password: tipo password para ocultar caracteres
+      required: obligatorio para enviar el formulario  
+    -->
+    <input type="password" name="password" placeholder="Contraseña" required>
+    
+    <!-- Botón para enviar formulario de login -->
+    <button type="submit">Entrar</button>
+  </form>
+
+  <!-- FORMULARIO DE REGISTRO -->
+  <h2>Registrarse</h2>
+  <form action="../api/routes/auth.php?action=register" method="POST">
+    <!-- 
+      Campo nombre: texto simple para nombre completo
+      required: obligatorio para el registro
+    -->
+    <input type="text" name="nombre" placeholder="Nombre" required>
+    
+    <!-- Campo email: mismo que en login -->
+    <input type="email" name="email" placeholder="Correo" required>
+    
+    <!-- Campo password: mismo que en login -->
+    <input type="password" name="password" placeholder="Contraseña" required>
+    
+    <!-- Botón para enviar formulario de registro -->
+    <button type="submit">Registrar</button>
+  </form>
+</body>
+</html>
